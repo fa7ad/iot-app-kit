@@ -46,7 +46,7 @@
     "@babel/preset-env": "^7.12.1",
     "@babel/preset-react": "^7.12.1",
     "@babel/preset-typescript": "^7.12.1",
-    "@babel/runtime": "^7.12.1",
+    "@babel/runtime": "^7.29.2",
     "@testing-library/react": "^11.2.2",
     "@testing-library/jest-dom": "^4.2.4",
     "@types/dompurify": "2.3.3",
@@ -71,7 +71,7 @@
     "np": "^3.1.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
-    "ts-jest": "^27.0.4",
+    "ts-jest": "^29.4.9",
     "ts-node": "^10.0.0",
     "typescript": "^3.3.4000"
   },
@@ -80,7 +80,7 @@
     "@iot-app-kit/core": "^2.6.0",
     "@iot-app-kit/components": "^2.6.0",
     "@iot-app-kit/source-iottwinmaker": "^2.6.0",
-    "dompurify": "2.3.4",
+    "dompurify": "3.3.2",
     "uuid": "^8.3.2",
     "video.js": "7.20.3"
   },
