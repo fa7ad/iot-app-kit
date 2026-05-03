@@ -80,8 +80,8 @@
     "@iot-app-kit/core": "^2.6.0",
     "@iot-app-kit/components": "^2.6.0",
     "@iot-app-kit/source-iottwinmaker": "^2.6.0",
-    "dompurify": "2.3.4",
-    "uuid": "^8.3.2",
+    "dompurify": "3.4.0",
+    "uuid": "^14.0.0",
     "video.js": "7.20.3"
   },
   "peerDependencies": {
